@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Usha R - AI Engineer Profile"/>
+</p>
+
 ## Hi there 👋
 
  I'm Usha R. 👋
