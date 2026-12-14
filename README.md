@@ -1,16 +1,5 @@
-
 <p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Usha R - AI Engineer"/>
-</p>
-
-<h1 align="center">Hi, I'm Usha R. 👋</h1>
-
-<h3 align="center">
-  Aspiring AI Engineer | Research Enthusiast | Innovator
-</h3>
-
-<p align="center">
-  Building Intelligent Solutions | Exploring Technology | Creating Impact
+  <img src="./ce43d55b-c986-4496-968b-d4e196c32838.png" width="100%" alt="Usha R - AI Engineer"/>
 </p>
 
 ---
